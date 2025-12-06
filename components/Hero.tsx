@@ -8,12 +8,12 @@ export const Hero: React.FC = () => {
   };
 
   return (
-    <section id={SectionId.HERO} className="relative min-h-[90vh] flex flex-col justify-center items-center pt-32 pb-20 overflow-hidden bg-[#F5F3EF]">
+    <section id={SectionId.HERO} className="relative min-h-[90vh] flex flex-col justify-center items-center pt-24 md:pt-32 pb-20 overflow-hidden bg-[#F5F3EF]">
       <div className="max-w-5xl mx-auto px-6 text-center z-10">
         
         <FadeIn>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif text-olive-900 mb-8 leading-[1.1] tracking-tight">
-            Boutique Marketing <br className="hidden md:block"/>
+            Intentional Strategy <br className="hidden md:block"/>
             <span className="italic font-light text-olive-600/90">With Real Results.</span>
           </h1>
         </FadeIn>
@@ -21,7 +21,6 @@ export const Hero: React.FC = () => {
         <FadeIn delay={150}>
           <p className="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto leading-relaxed font-light">
             A modern digital & experiential agency helping brands grow through content, strategy, and partnerships.
-            <br className="hidden md:block" /> Rooted in NYC.
           </p>
         </FadeIn>
 

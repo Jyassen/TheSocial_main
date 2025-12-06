@@ -62,12 +62,11 @@ export const Services: React.FC = () => {
           <FadeIn delay={200}>
             <span className="text-olive-600 font-bold tracking-widest uppercase text-xs mb-4 block">About TheSocial</span>
             <h2 className="text-4xl md:text-5xl font-serif text-olive-900 mb-8 leading-tight">
-              A boutique digital marketing agency built on intention.
+              A boutique agency built on intention.
             </h2>
             <div className="space-y-6 text-lg text-gray-600 font-light leading-relaxed">
               <p>
-                TheSocial is a boutique digital marketing agency built on intention, creativity, and measurable results.
-                We help brands grow through strategic storytelling, content production, digital advertising, and partnerships.
+                TheSocial is a boutique digital marketing agency built on intention, creativity, and measurable results. We help brands grow through strategic storytelling, content production, digital advertising, and partnerships.
               </p>
               <p>
                 Rooted in NYC’s culture and energy, our work blends creativity and analytics to deliver clear, meaningful outcomes for founders and businesses.
@@ -90,7 +89,7 @@ export const Services: React.FC = () => {
         <div className="text-center max-w-3xl mx-auto mb-20">
           <FadeIn>
             <h2 className="text-4xl md:text-5xl font-serif text-olive-900 mb-4">Work with us for accelerated growth</h2>
-            <p className="text-gray-500 text-lg">Learn more about our services</p>
+            <p className="text-gray-500 text-lg">Comprehensive services from digital to physical.</p>
           </FadeIn>
         </div>
 
