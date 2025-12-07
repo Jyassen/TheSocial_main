@@ -1,0 +1,104 @@
+# TheSocial - Project Rules
+
+You are an expert in React 19, Vite, TypeScript, and Tailwind CSS.
+
+## Project Overview
+
+This is a boutique digital agency website built with React 19, Vite 6, and TypeScript. The site features a modern, elegant aesthetic with smooth animations and a cohesive olive/bronze color palette.
+
+## Tech Stack
+
+- React 19.2.1
+- Vite 6.2.0
+- TypeScript 5.8.2
+- Tailwind CSS v4 (with @tailwindcss/postcss)
+- lucide-react (icons)
+- recharts (data visualization)
+
+## Code Style
+
+### Components
+
+- Use functional components with `React.FC` typing
+- Name components using PascalCase
+- Export components as named exports (not default exports) except for `App.tsx`
+- Place all components in the `components/` directory
+- One component per file
+
+### TypeScript
+
+- Define shared types and interfaces in `types.ts`
+- Use interfaces for object shapes, enums for fixed string values
+- Always type component props with explicit interfaces
+- Use `React.FC<Props>` pattern for component typing
+
+### Imports
+
+- Use the `@/` path alias for local imports (configured in tsconfig.json)
+- Order imports: React first, then external packages, then local modules
+- Example: `import { SectionId } from '@/types';`
+
+### Styling
+
+- Use Tailwind CSS v4 utility classes exclusively
+- Custom theme is defined in `index.css` using `@theme` directive
+- Follow the established color palette:
+  - Primary: olive shades (`olive-600`, `olive-900`, etc.)
+  - Accent: bronze (`bronze-500`, `#C08552`)
+  - Background: warm off-white (`#F5F3EF`)
+  - Text: `gray-600`, `gray-900`
+- Use responsive prefixes: `sm:`, `md:`, `lg:`
+- Maintain consistent spacing with Tailwind scale
+
+### UI Components
+
+- Reuse UI primitives from `components/UI.tsx`:
+  - `FadeIn` - intersection observer animation wrapper
+  - `Button` - styled button with variants (primary, outline, text)
+  - `Section` - consistent section wrapper with padding
+- Apply animations via `FadeIn` component with optional `delay` prop
+
+### Patterns
+
+- Use smooth scroll navigation: `document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })`
+- Reference sections using `SectionId` enum from types
+- Structure sections with semantic HTML (`<section>`, `<main>`, `<nav>`)
+
+## File Structure
+
+```
+/
+├── App.tsx              # Main app component
+├── index.tsx            # Entry point
+├── index.html           # HTML template
+├── index.css            # Tailwind CSS with @theme config
+├── types.ts             # Shared TypeScript types
+├── components/
+│   ├── UI.tsx           # Reusable UI primitives
+│   ├── Navbar.tsx       # Navigation
+│   ├── Hero.tsx         # Hero section
+│   ├── Services.tsx     # Services section
+│   ├── Results.tsx      # Results/stats section
+│   ├── Values.tsx       # Values section
+│   └── Contact.tsx      # Contact form section
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── tailwind.config.js   # Tailwind configuration (v4 uses @theme in CSS)
+└── postcss.config.js    # PostCSS configuration
+```
+
+## Best Practices
+
+- Keep components focused and single-purpose
+- Ensure all interactive elements are keyboard accessible
+- Design mobile-first, enhance for larger screens
+- Use semantic HTML elements
+- Maintain consistent animation timing (duration-300, duration-1000)
+- Apply blur effects and gradients for depth (blur-3xl, rounded-full)
+
+## Environment
+
+- Dev server runs on port 3000
+- API keys are accessed via `process.env.GEMINI_API_KEY`
+

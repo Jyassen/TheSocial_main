@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-olive-50: #F4F6F0;
+  --color-olive-100: #E6EADF;
+  --color-olive-200: #C8D1BB;
+  --color-olive-300: #AAB897;
+  --color-olive-400: #8C9F73;
+  --color-olive-500: #6E864F;
+  --color-olive-600: #586B3F;
+  --color-olive-700: #42502F;
+  --color-olive-800: #2C3620;
+  --color-olive-900: #161B10;
+  
+  --color-beige-50: #FBFBF9;
+  --color-beige-100: #F5F3EF;
+  --color-beige-200: #EAE6DD;
+  --color-beige-300: #DFD9CB;
+  
+  --color-bronze-500: #C08552;
+  --color-bronze-600: #A36B3B;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  background-color: #F5F3EF;
+  color: #1A1A1A;
+}
+
+.fade-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.fade-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 700ms ease-out, transform 700ms ease-out;
+}
